@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=210&section=header&text=Sha8lny&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Smart%20Student%20Career%2C%20Freelancing%20%26%20B2B%20Training%20Platform&descAlignY=62&descSize=16&descColor=E6F1F5" width="100%" alt="Sha8lny Header Banner" />
+<img src="assets/banner.svg" width="100%" alt="Sha8lny Header Banner" />
 
 <h3>شغلني — Bridging University Students, Verified Training & Corporate Talent Acquisition</h3>
 
@@ -311,5 +311,5 @@ Sha8lny/
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=100&section=footer" width="100%" alt="Sha8lny Footer Banner" />
+  <img src="assets/footer.svg" width="100%" alt="Sha8lny Footer Banner" />
 </div>
